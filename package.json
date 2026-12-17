@@ -1,8 +1,8 @@
 {
   "name": "jobpulse-uk",
   "version": "0.0.1",
-  "description": "",
-  "author": "",
+  "description": "Back-end service that collects UK developer job ads and serves skill trends through an API",
+  "author": "Arvin Alasvandian",
   "private": true,
   "license": "UNLICENSED",
   "type": "module",
