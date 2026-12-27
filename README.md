@@ -29,6 +29,20 @@ To run the tests:
 ```bash
 npm test
 ```
+
+## Local services
+
+PostgreSQL and Redis run in Docker. Docker must be running first.
+
+- PostgreSQL: `localhost:5433` (not the default 5432, to avoid clashing with a PostgreSQL already installed on your computer)
+- Redis: `localhost:6379`
+
+```bash
+docker compose up -d   # start both in the background
+docker compose ps      # check that both are healthy
+docker compose down    # stop both (database data is kept)
+```
+
 I'm building this during my own search for a graduate back-end role, to see which skills UK employers are actually asking for.
 
 ## Requirements
