@@ -19,6 +19,7 @@ Status: work in progress
 
 ```bash
 npm install
+cp .env.example .env
 npm run start:dev
 ```
 
