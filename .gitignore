@@ -29,3 +29,6 @@ Thumbs.db
 !.vscode/settings.json
 !.vscode/extensions.json
 *.swp
+
+# Generated Prisma Client
+/src/generated/prisma

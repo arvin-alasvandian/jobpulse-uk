@@ -20,6 +20,9 @@ Status: work in progress
 ```bash
 npm install
 cp .env.example .env
+docker compose up -d
+npm run prisma:generate
+npm run prisma:deploy
 npm run start:dev
 ```
 
