@@ -28,6 +28,9 @@ npm run start:dev
 
 The API runs at http://localhost:3000.
 
+- `GET /health`: returns 200 if the app is running
+- `GET /ready`: returns 200 if the database is reachable, or 503 if it is not
+
 To run the tests:
 
 ```bash
