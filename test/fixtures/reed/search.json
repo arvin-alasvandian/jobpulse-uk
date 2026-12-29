@@ -1,0 +1,56 @@
+{
+  "results": [
+    {
+      "jobId": 90000001,
+      "employerId": 800001,
+      "employerName": "Bramblegate Software",
+      "employerProfileId": null,
+      "employerProfileName": null,
+      "jobTitle": "Graduate Node.js Developer",
+      "locationName": "London",
+      "minimumSalary": 32000,
+      "maximumSalary": 38000,
+      "currency": "GBP",
+      "expirationDate": "22/01/2027",
+      "date": "11/12/2026",
+      "jobDescription": "Bramblegate Software is looking for a graduate developer to join our platform team. You will build REST APIs with Node.js, TypeScript and PostgreSQL... ",
+      "applications": 14,
+      "jobUrl": "https://www.reed.co.uk/jobs/graduate-nodejs-developer/90000001"
+    },
+    {
+      "jobId": 90000002,
+      "employerId": 800002,
+      "employerName": "Fennick & Rowe Digital",
+      "employerProfileId": null,
+      "employerProfileName": null,
+      "jobTitle": "Back-End Developer (NestJS)",
+      "locationName": "Manchester",
+      "minimumSalary": 45000,
+      "maximumSalary": 55000,
+      "currency": "GBP",
+      "expirationDate": "15/01/2027",
+      "date": "04/12/2026",
+      "jobDescription": "We need a back-end developer with experience of NestJS, Docker and Redis to help us grow our booking platform. Hybrid working, two days a week in the office... ",
+      "applications": 31,
+      "jobUrl": "https://www.reed.co.uk/jobs/back-end-developer-nestjs/90000002"
+    },
+    {
+      "jobId": 90000003,
+      "employerId": 800003,
+      "employerName": "Larkmoor Analytics",
+      "employerProfileId": null,
+      "employerProfileName": null,
+      "jobTitle": "Junior Software Engineer",
+      "locationName": "Leeds",
+      "minimumSalary": null,
+      "maximumSalary": null,
+      "currency": null,
+      "expirationDate": "29/01/2027",
+      "date": "18/12/2026",
+      "jobDescription": "Larkmoor Analytics builds reporting tools for retailers. As a junior engineer you will work with JavaScript, SQL and AWS alongside a friendly senior team... ",
+      "applications": 0,
+      "jobUrl": "https://www.reed.co.uk/jobs/junior-software-engineer/90000003"
+    }
+  ],
+  "totalResults": 3
+}
